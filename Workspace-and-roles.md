@@ -2,17 +2,17 @@
 
 ## Dane prywatne i wspólne / Personal and shared data
 
-Profil, legitymacja prasowa i akredytacje należą do konta użytkownika. Terminarz, linki i operacje Centrum wydarzeń należą do workspace i są dostępne jego członkom.
+Profil, legitymacja prasowa i akredytacje należą do konta użytkownika. Terminarz, linki i operacje Centrum wydarzeń należą do workspace i są dostępne jego członkom zgodnie z rolą.
 
-Your profile, press card, and accreditations belong to your account. Fixtures, links, and Event Center work belong to a workspace and are shared with its members.
+Your profile, press card, and accreditations belong to your account. Fixtures, links, and Event Center work belong to a workspace and are available to members according to their role.
 
 ## Role
 
-PressDesk obsługuje role: **owner**, **admin**, **editor**, **photographer**, **commentator** i **viewer**. Zakres dostępu zależy od zasobu i jest egzekwowany przez Supabase RLS oraz funkcje backendowe. Ukrycie przycisku w interfejsie nie nadaje ani nie odbiera uprawnień.
+PressDesk obsługuje role **owner**, **admin**, **editor**, **photographer**, **commentator** i **viewer**. Właściciele, administratorzy i redaktorzy zarządzają operacjami workspace. Pozostali członkowie mają dostęp do odczytu, checklisty i przypisanych zadań w zakresie egzekwowanym przez bazę danych.
 
-PressDesk supports **owner**, **admin**, **editor**, **photographer**, **commentator**, and **viewer** roles. Access depends on the resource and is enforced by Supabase RLS and backend functions. UI visibility is not an authorization boundary.
+PressDesk supports **owner**, **admin**, **editor**, **photographer**, **commentator**, and **viewer** roles. Owners, administrators, and editors manage workspace operations. Other members can read shared information, update checklists, and change the status of their assigned tasks, as enforced by the database.
 
-Szczegółowy opis ról znajduje się w [ROLES-AND-PERMISSIONS.md](https://github.com/akopijka/PresDessk/blob/main/docs/ROLES-AND-PERMISSIONS.md).
+Szczegóły: [role i uprawnienia](https://github.com/akopijka/PresDessk/blob/main/docs/roles-and-permissions.md).
 
 ## Zaproszenia / Invitations
 
