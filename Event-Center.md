@@ -6,17 +6,21 @@ Event Center organizes newsroom work around sports events. Its data belongs to a
 
 ## Przebieg pracy / Workflow
 
-1. Otwórz wydarzenie z terminarza lub Centrum wydarzeń.
-2. Sprawdź datę, miejsce i kontekst meczu.
-3. Uzupełnij informacje redakcyjne i aktualizuj status pracy zgodnie z ustaleniami zespołu.
-4. Korzystaj z historii i powiązanych dokumentów, aby zachować kontekst zmian.
-5. Po zakończeniu sprawdź, czy informacje są aktualne i dostępne właściwym osobom.
+### Polski
 
-1. Open an event from the fixtures or Event Center.
-2. Check the date, venue, and match context.
-3. Add newsroom details and update the work status according to your team’s process.
-4. Use history and related documents to keep the context of changes.
-5. When finished, confirm the information is current and visible to the right people.
+- Otwórz wydarzenie z terminarza lub Centrum wydarzeń.
+- Sprawdź datę, miejsce i kontekst meczu.
+- Przypisz osoby do zadań i uzupełnij checklistę redakcyjną.
+- Aktualizuj status pracy, a po wydarzeniu zapisz raport i linki do publikacji.
+- Sprawdź, czy informacje są aktualne i dostępne właściwym osobom.
+
+### English
+
+- Open an event from the fixtures or Event Center.
+- Check the date, venue, and match context.
+- Assign people to tasks and update the newsroom checklist.
+- Update work status, then add a report and publication links after the event.
+- Confirm the information is current and visible to the right people.
 
 ## Dostęp i prywatność / Access and privacy
 
@@ -24,4 +28,4 @@ Uprawnienia wynikają z roli w workspace i są sprawdzane po stronie bazy danych
 
 Access follows the workspace role and is enforced by the database. Do not put passwords, invitation tokens, or private information that is not needed for event work here.
 
-Zobacz też: [Workspace and roles](https://github.com/akopijka/PresDessk/wiki/Workspace-and-roles), [Getting started](https://github.com/akopijka/PresDessk/wiki/Getting-started).
+Szczegóły: [Workspace and roles](https://github.com/akopijka/PresDessk/wiki/Workspace-and-roles), [projekt bazy Centrum wydarzeń](https://github.com/akopijka/PresDessk/blob/main/docs/event-center-database-design.md), [Getting started](https://github.com/akopijka/PresDessk/wiki/Getting-started).
