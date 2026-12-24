@@ -11,7 +11,8 @@ PressDesk is a bilingual newsroom workspace for SektorZ photographers and editor
 - [Workspace i role / Workspace and roles](Workspace-and-roles)
 - [Centrum wydarzeń / Event Center](Event-Center)
 - [FAQ](FAQ)
-- [Przewodnik użytkownika](https://github.com/akopijka/PresDessk/blob/main/docs/USER-GUIDE.md)
+- [Bezpieczeństwo i prywatność / Security and privacy](Security-and-privacy)
+- [Przewodnik użytkownika](https://github.com/akopijka/PresDessk/blob/main/docs/user-guide.md)
 
 ## Wsparcie / Support
 
